@@ -76,7 +76,7 @@
 
 #### Lynette had a great family recipe for fried chicken.
 
-#### Of course, she didn't cook much while moving up the corporate ladder.
+#### Of course, she didn't cook much while she was moving up the corporate ladder.
 
 #### She didn't have the time.
 
@@ -96,7 +96,7 @@
 
 #### she was now forced to get her chicken from the fast-food restaurant.
 
-#### Lynette would've appreciated the irony if she'd thought about it.
+#### Lynette would've appreciated the irony if she'd stopped to think about it.
 
 #### But she couldn't. She didn't have the time.
 
@@ -146,11 +146,11 @@
 
 #### I want you to casually mention how much I paid for your necklace.
 
-#### Why not pin the receipt to my chest?
+#### Why not I just pin the receipt to my chest?
 
 #### He let me know how much he paid
 
-#### for his wife's convertible.
+#### for his wife's new convertible.
 
 #### Look, just work it into the conversation.
 
@@ -158,7 +158,7 @@
 
 #### Why not? At the Donahue party, everyone was talking mutual funds.
 
-#### You found a way to mentioned you slept with half the Yankee outfield.
+#### And you found a way to mentioned you slept with half the Yankee outfield.
 
 #### I'm telling you, it came up in the context of the conversation.
 
@@ -182,7 +182,7 @@
 
 #### Yes, Bree's many talents were known throughout the neighborhood.
 
-#### Everyone on Wisteria Lane thought of Bree as the perfect wife and mother.
+#### And everyone on Wisteria Lane thought of Bree as the perfect wife and mother.
 
 #### Everyone, that is, except her own family.
 
@@ -240,17 +240,17 @@
 
 #### Well, sometimes people are so unhappy,
 
-#### they think that's the only way to solve their problems.
+#### they think that's the only way they can solve their problems.
 
 #### Mrs. Young always seemed happy. - Yeah.
 
-#### Sometimes people pretend to be one way,
+#### Sometimes people pretend to be one way on the outside
 
 #### when they're totally different on the inside.
 
-#### Oh, you mean like how dad's girlfriend always smiling and says nice things,
+#### Oh, you mean like how dad's girlfriend is always smiling and says nice things,
 
-#### but we know she's a bitch.
+#### but deep down we just know she's a bitch.
 
 #### I don't like that word, Julie.
 
@@ -318,7 +318,7 @@
 
 #### We all have moments of desperation.
 
-#### If we can face them head-on, that's when we'd find out how strong we really are.
+#### If we can face them head-on, that's when we'd find out just how strong we really are.
 
 #### Susan.
 
@@ -338,13 +338,13 @@
 
 #### she should have come to us. She should've let us help her.
 
-#### What problems could she have had? She was healthy,
+#### What kind of problems could she have had? She was healthy,
 
 #### had a great home, a nice family. Her life was...
 
 #### Our life.
 
-#### No. If Mary Alice was having a crisis,
+#### No. If Mary Alice was having some sort of crisis,
 
 #### we'd have known.
 
@@ -452,7 +452,7 @@
 
 #### He's renting for tax purposes,
 
-#### but hopes to buy a place soon.
+#### but he hopes to buy a place soon.
 
 #### I can't believe you went over there
 
@@ -476,7 +476,7 @@
 
 #### I don't want to talk to you about my love life any more.
 
-#### It warns me out
+#### It wears me out
 
 #### I wouldn't have said anything. It's just...
 
@@ -492,13 +492,13 @@
 
 #### Hi, Mike. I brought you a little house-warming gift.
 
-#### I should've brought something by earlier, but
+#### I probably should've brought something by earlier, but
 
-#### Actually, you're the first to stop by. - Really?
+#### Actually, you're the first neighbor to stop by. - Really?
 
 #### Susan knew she was lucky.
 
-#### An eligible bachelor had moved on to Wisteria Lane - Welcome
+#### An eligible bachelor had moved on to Wisteria Lane
 
 #### and she was the first to find out.
 
@@ -538,8 +538,6 @@
 
 #### but I was sort of in the middle of something.
 
-#### I'm late for an appointment.
-
 #### I just wanted to say hi.
 
 #### And just like that, the race for Mike Delfino had begun.
@@ -550,7 +548,7 @@
 
 #### But she was reminded that when it came to men...
 
-#### Do you think you could stop by later and take a look at my pipes?
+#### Do you think you could stop by later tonight and take a look at my pipes?
 
 #### ...Women don't fight fair. - Sure.
 
@@ -562,7 +560,7 @@
 
 #### Gabrielle.
 
-#### No, no. I'm not going.
+#### No, no no no. I'm not going.
 
 #### It's business. Tanaka expects everyone to bring their wives.
 
@@ -584,11 +582,11 @@
 
 #### I really hate the way you talk to me.
 
-#### And I hate that I spent $15,000 on your diamond necklace which you couldn't live without.
+#### And I really hate that I spent $15,000 on your diamond necklace that you couldn't live without.
 
 #### But I'm learning to deal with it.
 
-#### So can I tell Tanaka we'll be there tomorrow?
+#### So can I tell Tanaka we'll be there tomorrow night?
 
 #### John, we have bandages top shelf in the kitchen.
 
@@ -604,7 +602,7 @@
 
 #### Is your finger ok? - Yeah, it's just a small cut.
 
-#### Let me see. Mmm.
+#### Let me see.
 
 #### You know, Mrs. Solis, I really like it when we hook up,
 
@@ -704,7 +702,7 @@
 
 #### Mom.
 
-#### Not now. Mommy's threatening daddy.
+#### Not now honey. Mommy's threatening daddy.
 
 #### Mom. - No, I...
 
@@ -770,7 +768,7 @@
 
 #### Stop being so nervous.
 
-#### You're just asking him to dinner. No big deal.
+#### You're just asking him out to dinner. No big deal.
 
 #### You're right.
 
@@ -804,7 +802,7 @@
 
 #### What are you...? - I was making ambrosia.
 
-#### And I made too much so I thoughtI'd bring some over to Mike.
+#### And I made too much so I thought I'd bring some over to Mike.
 
 #### What's going on?
 
@@ -950,7 +948,7 @@
 
 #### I have to go back to 'Frisco in the morning.
 
-#### But I got your call. You sounded frazzled.
+#### But I got your call. You sounded a little frazzled.
 
 #### Yeah.
 
@@ -962,9 +960,9 @@
 
 #### Ohhh! - Yeah!
 
-#### But I'm not giving it to you unless you promise to go outside right now
+#### But I'm not giving it to you unless you promise me to go outside right now
 
-#### and practise throwing for 20 minutes. You promise?
+#### and practise throwing for 20 minutes. Ok? You promise?
 
 #### Yeah! Yeah! Yeah! - Punks. Get out!
 
@@ -984,7 +982,7 @@
 
 #### Wait. I gotta tell you I was having trouble with swelling.
 
-#### The doctor took me off the pill.
+#### The the doctor took me off the pill.
 
 #### You just gotta put on a condom.
 
@@ -1004,13 +1002,13 @@
 
 #### Since when do you make mistakes?
 
-#### What does that mean?
+#### What's that supposed to mean?
 
 #### It means I'm sick of you being so damn perfect all the time.
 
 #### I'm sick of the bizarre way your hair doesn't move.
 
-#### I'm sick of you making our bed in the morning before I've used the bathroom.
+#### I'm sick of you making our bed in the morning before I've even used the bathroom.
 
 #### You're this plastic suburban housewife, with her pearls and spatula,
 
@@ -1048,7 +1046,7 @@
 
 #### I just said he's not doing his job.
 
-#### It's dark. You just can't see the lawn has been mowed.
+#### It's dark. You just can't see that the lawn has been mowed.
 
 #### It hasn't been. Feel this grass.
 
