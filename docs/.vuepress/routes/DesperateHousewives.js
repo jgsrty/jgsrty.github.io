@@ -1,42 +1,47 @@
 const genSidebarConfig = require("./getSidebarConfig");
 module.exports = [
   {
-    text: "绝望主妇第一季",
+    text: "Good Will Hunting",
+    collapsible: true,
+    children: genSidebarConfig("english/GoodWillHunting/clips", false),
+  },
+  {
+    text: "DesperateHousewives1",
     collapsible: true,
     children: genSidebarConfig("english/DesperateHousewives/season", false),
   },
   {
-    text: "绝望主妇第二季",
+    text: "DesperateHousewives2",
     collapsible: true,
     children: genSidebarConfig("english/DesperateHousewives/season2", false),
   },
   {
-    text: "绝望主妇第三季",
+    text: "DesperateHousewives3",
     collapsible: true,
     children: genSidebarConfig("english/DesperateHousewives/season3", false),
   },
   {
-    text: "绝望主妇第四季",
+    text: "DesperateHousewives4",
     collapsible: true,
     children: genSidebarConfig("english/DesperateHousewives/season4", false),
   },
   {
-    text: "绝望主妇第五季",
+    text: "DesperateHousewives5",
     collapsible: true,
     children: genSidebarConfig("english/DesperateHousewives/season5", false),
   },
   {
-    text: "绝望主妇第六季",
+    text: "DesperateHousewives6",
     collapsible: true,
     children: genSidebarConfig("english/DesperateHousewives/season6", false),
   },
   {
-    text: "绝望主妇第七季",
+    text: "DesperateHousewives7",
     collapsible: true,
     children: genSidebarConfig("english/DesperateHousewives/season7", false),
   },
   {
-    text: "绝望主妇第八季",
+    text: "DesperateHousewives8",
     collapsible: true,
     children: genSidebarConfig("english/DesperateHousewives/season8", false),
   },
